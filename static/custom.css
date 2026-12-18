@@ -1,6 +1,9 @@
 :root {
     --link-color: #d66f0e;
     --text-color: #000;
+    --font-main: system-ui, sans-serif;
+    --font-secondary: Verdana, sans-serif;
+    --font-scale: 1.0rem;
 }
 
 @media (prefers-color-scheme: dark) {

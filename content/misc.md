@@ -14,7 +14,7 @@ Here is some material produced for workshop occasions (that will certainly evolv
 *The Archimedean Spiral: Uniform Rotation and Linear Motion* ([pdf in greek](/docs/koxlias.pdf)), 2017. Material for the workshop of Aristides Mavromatis and Apostolis Papanikolaou at Herakleidon Museum in Athens, intended as an activity for middle-school students and presented at middle-school professors. The aim was to propose a STEM activity for jointly introducing the physical modeling of the spiral movement and the mathematical notions used to describe the phenomenon (here periodic motion).
 
 *The Art Gallery Problem* ([pdf in french](/docs/art_gallery.pdf)), 2026. Material for a two-day workshop with high-school students
-    during [RJMI](https://filles-et-maths.fr/rjmi/) (*Rendez-vous des Jeunes Mathématiciennes et Informaticiennes*) at Inria. This problem was the topic of my own presentation back at Euromath 2012, when I was a high-school
+    during [RJMI](https://filles-et-maths.fr/rjmi/) (*Rendez-vous des Jeunes Mathématiciennes et Informaticiennes*) at Inria. This problem was the topic of my own presentation back at Euromath 2012, as a high-school
     student at Varvakeion high school in Athens. The present adaptation is a first attempt to introduce students to notions of algorithmic complexity used in scientific computing that are not typically covered in school curriculum.
 
 ## Past and current uses of technology

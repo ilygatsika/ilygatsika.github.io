@@ -42,7 +42,7 @@ Also find me on [arXiv](https://arxiv.org/search/?searchtype=author&query=Lygats
 
 ## News
 
-25/11/2026. We offer an internship position on dictionary learning for density fitting and pattern discovery, co-supervised with Damiano Lombardi at Inria Paris. More information on this offer is available [here](/docs/Stage_M2.pdf). Motivated final-year Master's students are invited to submit a motivation letter, CV and academic transcript.
+*25/11/2026* We offer an internship position on dictionary learning for density fitting and pattern discovery, co-supervised with Damiano Lombardi at Inria Paris. More information on this offer is available [here](/docs/Stage_M2.pdf). Motivated final-year Master's students in applied mathematics are invited to submit a motivation letter, CV and academic transcript via the [platform](https://recrutement.inria.fr/public/classic/en/offres/2026-10747).
 
 
 <div class="site-stats">

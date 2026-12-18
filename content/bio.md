@@ -2,14 +2,14 @@
 title = "Short bio"
 +++
 
-- 2026-2028: Postdoctoral researcher at [COMMEDIA](https://team.inria.fr/commedia) team, Inria Paris
+- 2026-28: Postdoctoral researcher at [COMMEDIA](https://team.inria.fr/commedia) team, Inria Paris
 
-- 2024-2026: Postdoctoral research engineer at [LMCE](https://www-lmce.cea.fr/), CEA Bruyères-le-Châtel
+- 2024-26: Postdoctoral research engineer at [LMCE](https://www-lmce.cea.fr/), CEA Bruyères-le-Châtel
 
 - 20/03/2024: Defended my PhD thesis on *Numerical methods for Gaussian discretizations in electronic
 structure theory problems* [[manuscript](https://theses.hal.science/tel-04693444v1/file/144147_LYGATSIKA_2024_archivage.pdf)] at [LJLL](https://www.ljll.fr/en/), Sorbonne Université
 
-- 2018-2019: MSc [Mathematics and
+- 2018-19: MSc [Mathematics and
   Applications](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/masters/master-mathematiques-et-applications-offre-2025-2026), Track [Mathematics of Modeling](https://www.ljll.fr/MathModel/),
   Major High-performance computing, Sorbonne Université
 
@@ -18,7 +18,7 @@ structure theory problems* [[manuscript](https://theses.hal.science/tel-04693444
     - Software developer intern in finite element mesh generation at [Dassault Systèmes](https://www.3ds.com/)
     - R&D intern at [Renault](https://www.renaultgroup.com/groupe/implantations/technocentre/)
 
-- 2014-2018: BSc at National and Kapodistrian University of Athens, [Department of Mathematics](https://en.math.uoa.gr/)
+- 2014-18: BSc at National and Kapodistrian University of Athens, [Department of Mathematics](https://en.math.uoa.gr/)
 
 - 1996: Born in Athens, Greece
 

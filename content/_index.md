@@ -17,12 +17,12 @@ Inria Paris\
 
 # About
 
-I am a postdoctoral researcher at [COMMEDIA](https://team.inria.fr/commedia) project-team at
-[Inria](https://www.inria.fr) Paris working on numerical methods for high-dimensional problems with [Damiano Lombardi](https://team.inria.fr/commedia/lombardi). My current research focuses on nonlinear approximation of functions, rank-structured decomposition and low-rank tensor formats. 
+I am currently a postdoctoral researcher at [COMMEDIA](https://team.inria.fr/commedia) project-team at
+[Inria](https://www.inria.fr) Paris working on numerical methods for high-dimensional problems with [Damiano Lombardi](https://team.inria.fr/commedia/lombardi). My current research focuses on problems in nonlinear approximation of functions for constructing parsimonious representations.
 
-Previously, I was a postdoctoral research engineer at [LMCE](https://www-lmce.cea.fr/) at the French Alternative Energies and Atomic Energy Commission ([CEA](https://www.cea.fr/)) Bruyères-le-Châtel, where I was a member of the team of [Marc Torrent](https://www-lmce.cea.fr/team/condensed_matter_physics/torrent.html). My work concerned the development of a spectrum slicing eigensolver for plane-wave density functional theory on GPU architectures in the [Abinit](https://www.abinit.org/) open-source software for materials science calculations.
+Previously, I was a postdoctoral research engineer at [LMCE](https://www-lmce.cea.fr/) at the French Alternative Energies and Atomic Energy Commission ([CEA](https://www.cea.fr/)) Bruyères-le-Châtel, where I was a member of the material science team of [Marc Torrent](https://www-lmce.cea.fr/team/condensed_matter_physics/torrent.html). My work was the development of a spectrum slicing eigensolver for plane-wave density functional theory on GPU-accelerated architectures in the [Abinit](https://www.abinit.org/) open-source software for materials science calculations. I was fascinated to be able to write code for one of the french national supercomputers, Topaze, that was also physically located right next the center.
 
-I obtained my PhD in applied mathematics under the supervision of [Yvon Maday](https://www.ljll.fr/maday/) and [Jean-Philip Piquemal](https://piquemalresearch.com/) at the Laboratoire Jacques-Louis Lions ([LJLL](https://www.ljll.fr/en/)) at [Sorbonne Université](https://www.sorbonne-universite.fr/). My PhD was funded by the Extreme-scale Mathematically-based Computational Chemistry ([EMC2](https://erc-emc2.eu/)) ERC Synergy grant. In my thesis, I studied electronic structure problems discretized over atomic Gaussian-type orbital basis sets suffering from overcompleteness.
+I obtained my PhD in applied mathematics under the supervision of [Yvon Maday](https://www.ljll.fr/maday/) and [Jean-Philip Piquemal](https://piquemalresearch.com/) at the Laboratoire Jacques-Louis Lions ([LJLL](https://www.ljll.fr/en/)) at [Sorbonne Université](https://www.sorbonne-universite.fr/). The funding of my PhD was part of the Extreme-scale Mathematically-based Computational Chemistry ([EMC2](https://erc-emc2.eu/)) ERC Synergy grant. In my thesis, I studied electronic structure problems discretized over atomic Gaussian-type orbital basis sets suffering from overcompleteness. 
 
 Also find me on [arXiv](https://arxiv.org/search/?searchtype=author&query=Lygatsika%2C+I),
 [HAL](https://hal.science/search/index/q/*/authIdHal_i/1413870), [ORCID](https://orcid.org/0009-0009-7942-276X),
@@ -35,16 +35,14 @@ Also find me on [arXiv](https://arxiv.org/search/?searchtype=author&query=Lygats
 
 ## Research interests
 
-- Numerical analysis of approximation problems
-- High-performance computing
-- Hardware acceleration
-- Electronic structure calculations
-
+- Sparse and low-rank approximations
+- High-performance and scientific computing
+- Electronic structure theory problems
 ---
 
 ## News
 
-25/11/2026. Open internship position on dictionary learning for density fitting and pattern discovery, co-supervised with Damiano Lombardi at Inria Paris. More information on this offer is available [here](/docs/Stage_M2.pdf). Interested final-year Master's students are invited to submit a motivation letter, CV and academic transcript.
+25/11/2026. We offer an internship position on dictionary learning for density fitting and pattern discovery, co-supervised with Damiano Lombardi at Inria Paris. More information on this offer is available [here](/docs/Stage_M2.pdf). Motivated final-year Master's students are invited to submit a motivation letter, CV and academic transcript.
 
 
 <div class="site-stats">

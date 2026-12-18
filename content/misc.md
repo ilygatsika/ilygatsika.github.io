@@ -3,7 +3,7 @@ title = ""
 +++
 
 This page contains resources on various topics related to science but not
-directly linked to my research topics.
+directly linked to my research topics in particular.
 
 ## Maths outreach
 
@@ -17,13 +17,13 @@ I am also a volunteer at the french national program [Chiche](https://chiche.inr
     computational scientist to students and particularly to girls, beyond stereotypes.
 
 
-## Open discussion
+## Past and current uses of technology
 
 A place to share thoughts or resources I find interesting on current topics of
-discussion.
+discussion, mainly concerning our digital life.
 
 - Questions and concerns on the scientific production and work cycles with the use of AI, as raised by the HPC research scientist Emmanuel Jeannot in [his essay](https://www.labri.fr/perso/ejeannot/ai-driven-science/ai-driven-science.html) in June 2026. This is not the first time scientists attempt to document or trace the presence of industrialisation in modern science. In another field that is historically linked to technological progress, that is space exploration, astronomers gather evidence of the industrialisation of space and talk about their perception of space pollution in the documentary film [*Shifting baselines*, 2025](
 https://f3m.ca/en/film/shifting-baselines/
-) (in english).
+) (in english). It is fascinating to see what cataloging satellites since 1957 can actually tell us about today's technology.
 - On the impact of AI use in the scientific community and in the ways of sharing scientific work, as reflected in the announcement of [arXiv's policy update](https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/) on preprint submissions to the open-access archive on October 1st 2026. According to the available [stats](https://arxiv.org/stats/monthly_submissions), monthly submissions count for October 2026 was 52% higher than in October 2025.
 - On the impact of AI in code development practices and the reasons why [Codeberg's terms of use changed](https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html) to protect open source projects in the Git hosting platform. A documentary film on the history and organisation of collective efforts to protect free software and intellectual property rights: [*La bataille du libre*, 2019](https://www.labatailledulibre.org/en/the-movie/) (in french).

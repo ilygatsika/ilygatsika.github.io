@@ -2,7 +2,7 @@
 title = "Research"
 +++
 
-This is an overview of my current or recent work organised by topic, that I try to keep up to update.
+The present page contains an overview of my current or recent work organised by topic.
 
 ### Sparse auxiliary basis generation for the density fitting problem: a nonlinear optimization approach
 

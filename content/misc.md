@@ -9,7 +9,7 @@ specifically linked to my research topics.
 
 From time to time, I enjoy being involved in public workshops or school visits for making mathematical activities accessible to students and presenting the scientific profession to a broad school audience, with an interest in encouraging girls to pursue science in particular. I volunteer as a guest speaker at the french national [Chiche!](https://chiche.inria.fr) program for introducing the profession of computational scientist to school students and particularly to girls, beyond stereotypes.
 
-Here is the material I produced for some occasions (that will certainly evolve):
+Here is some material produced for workshop occasions (that will certainly evolve):
 
 *The Archimedean Spiral: Uniform Rotation and Linear Motion* ([pdf in greek](/docs/koxlias.pdf)), 2017. Material for the workshop of Aristides Mavromatis and Apostolis Papanikolaou at Herakleidon Museum in Athens, intended as an activity for middle-school students and presented at middle-school professors. The aim was to propose a STEM activity for jointly introducing the physical modeling of the spiral movement and the mathematical notions used to describe the phenomenon (here periodic motion).
 

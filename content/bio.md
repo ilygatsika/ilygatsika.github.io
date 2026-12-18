@@ -16,9 +16,9 @@ structure theory problems* [[manuscript](https://theses.hal.science/tel-04693444
     - Research internship on *Error bars for vibrational frequencies in quantum chemistry*, supervised by [Julia
       Contreras-García](https://www.lct.jussieu.fr/pagesperso/contrera/), [David Gontier](https://cermics.enpc.fr/~gontierd/) and [Yvon Maday](https://www.ljll.fr/maday/)
     - Software developer intern in finite element mesh generation at [Dassault Systèmes](https://www.3ds.com/)
-    - R&D intern at [Renault](https://www.renaultgroup.com/groupe/implantations/technocentre/)
+    - R&D intern on cartographic data analysis at [Renault](https://www.renaultgroup.com/groupe/implantations/technocentre/)
 
 - 2014-18: BSc at National and Kapodistrian University of Athens, [Department of Mathematics](https://en.math.uoa.gr/)
 
-- 1996: Born in Athens, Greece
+- 1996: Born in Athens, Greece. Some [photos](https://ilygatsika.github.io/photography/) of places there.
 

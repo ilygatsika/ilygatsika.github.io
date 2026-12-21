@@ -17,7 +17,7 @@ Here is some material produced for workshop occasions (that will certainly evolv
     during [RJMI](https://filles-et-maths.fr/rjmi/) (*Rendez-vous des Jeunes Mathématiciennes et Informaticiennes*) at Inria. This problem was the topic of my own presentation back at Euromath 2012, as a high-school
     student at Varvakeion high school in Athens. The present adaptation is a first attempt to introduce students to notions of algorithmic complexity used in scientific computing that are not typically covered in school curriculum.
 
-## Past and current uses of technology
+## Modern uses of technology
 
 A collection of thoughts or resources I find interesting on current topics of discussion, mainly concerning our digital life.
 

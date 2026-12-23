@@ -15,6 +15,8 @@ Inria Paris\
     <span class="email">&nbspioanna-maria<!--ss-->.lygatsika<!--pp--> [at] inria.f<!--mm-->r</span>
 </p>
 
+![My photo](/img/profile.jpg)
+
 # About
 
 I am currently a postdoctoral researcher at [COMMEDIA](https://team.inria.fr/commedia) project-team at
@@ -28,8 +30,6 @@ Also find me on [arXiv](https://arxiv.org/search/?searchtype=author&query=Lygats
 [HAL](https://hal.science/search/index/q/*/authIdHal_i/1413870), [ORCID](https://orcid.org/0009-0009-7942-276X),
 [Semantic Scholar](https://www.semanticscholar.org/author/Ioanna-Maria-Lygatsika/2302321735) and
 [Github](https://github.com/ilygatsika).
-
-![My photo](/img/profile.jpg)
 
 ---
 

@@ -47,5 +47,5 @@ Also find me on [arXiv](https://arxiv.org/search/?searchtype=author&query=Lygats
 
 <div class="site-stats">
   <br>
-  This webpage loads ~500 KB ·
+  This webpage loads ~12 KB ·
 </div>

@@ -20,7 +20,7 @@ Inria Paris\
 # About
 
 I am currently a postdoctoral researcher at [COMMEDIA](https://team.inria.fr/commedia) project-team at
-[Inria](https://www.inria.fr) Paris working on numerical methods for high-dimensional problems with [Damiano Lombardi](https://team.inria.fr/commedia/lombardi). My current research focuses on problems in nonlinear approximation of functions for constructing parsimonious representations.
+[Inria](https://www.inria.fr) Paris working on numerical methods for high-dimensional problems with [Damiano Lombardi](https://team.inria.fr/commedia/lombardi). My current research focuses on problems in nonlinear approximation of functions for constructing parsimonious and adaptive representations.
 
 Previously, I was a postdoctoral research engineer at the French Alternative Energies and Atomic Energy Commission ([CEA](https://www.cea.fr/)) research center at Bruyères-le-Châtel. There, as a member of the material science team of [Marc Torrent](https://www-lmce.cea.fr/team/condensed_matter_physics/torrent.html) in the [LMCE](https://www-lmce.cea.fr/) lab, my work was the development of a spectrum slicing eigensolver for plane-wave density functional theory on GPU-accelerated architectures in the [Abinit](https://www.abinit.org/) open-source software for materials science calculations. It was fascinating to code in the environment of one of the french national supercomputers, Topaze, that is also physically located right next to the center.
 

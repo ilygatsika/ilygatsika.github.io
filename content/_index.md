@@ -35,9 +35,9 @@ Also find me on [arXiv](https://arxiv.org/search/?searchtype=author&query=Lygats
 
 ## Research interests
 
-- Sparse and low-rank approximations
+- Numerical methods in high-dimensional approximation
 - High-performance and scientific computing
-- Electronic structure theory problems
+- Applications to electronic structure theory and PDEs
 ---
 
 ## News
